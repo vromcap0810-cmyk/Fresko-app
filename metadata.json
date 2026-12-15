@@ -1,0 +1,6 @@
+{
+  "name": "Fresko",
+  "description": "Gestión inteligente de nevera, congelador y despensa compartida en familia con alertas de caducidad, recetas de aprovechamiento, lista de la compra y logros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
